@@ -1,3 +1,3 @@
 # api-center
 api-center
-test
+프로젝트 착수 및 환경구성
